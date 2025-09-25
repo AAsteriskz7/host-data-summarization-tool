@@ -1,0 +1,119 @@
+[
+  {
+    "ip": "192.168.1.100",
+    "location": {
+      "country": "United States",
+      "city": "New York",
+      "coordinates": [40.7128, -74.0060]
+    },
+    "services": [
+      {
+        "port": 80,
+        "protocol": "tcp",
+        "service_name": "http",
+        "banner": "Apache/2.4.41 (Ubuntu)"
+      },
+      {
+        "port": 443,
+        "protocol": "tcp",
+        "service_name": "https",
+        "banner": "Apache/2.4.41 (Ubuntu) OpenSSL/1.1.1f"
+      }
+    ],
+    "software": [
+      {
+        "product": "Apache HTTP Server",
+        "version": "2.4.41",
+        "vendor": "Apache Software Foundation"
+      },
+      {
+        "product": "OpenSSL",
+        "version": "1.1.1f",
+        "vendor": "OpenSSL Project"
+      }
+    ],
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2021-44228",
+        "severity": "Critical",
+        "description": "Apache Log4j2 Remote Code Execution"
+      }
+    ]
+  },
+  {
+    "ip": "10.0.0.50",
+    "location": {
+      "country": "Canada",
+      "city": "Toronto",
+      "coordinates": [43.6532, -79.3832]
+    },
+    "services": [
+      {
+        "port": 22,
+        "protocol": "tcp",
+        "service_name": "ssh",
+        "banner": "OpenSSH_8.2p1 Ubuntu-4ubuntu0.5"
+      },
+      {
+        "port": 3306,
+        "protocol": "tcp",
+        "service_name": "mysql",
+        "banner": "MySQL 8.0.28-0ubuntu0.20.04.3"
+      }
+    ],
+    "software": [
+      {
+        "product": "OpenSSH",
+        "version": "8.2p1",
+        "vendor": "OpenBSD"
+      },
+      {
+        "product": "MySQL",
+        "version": "8.0.28",
+        "vendor": "Oracle Corporation"
+      }
+    ],
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2021-41617",
+        "severity": "Medium",
+        "description": "OpenSSH privilege escalation vulnerability"
+      }
+    ]
+  },
+  {
+    "ip": "172.16.0.25",
+    "location": {
+      "country": "Germany",
+      "city": "Berlin",
+      "coordinates": [52.5200, 13.4050]
+    },
+    "services": [
+      {
+        "port": 21,
+        "protocol": "tcp",
+        "service_name": "ftp",
+        "banner": "vsftpd 3.0.3"
+      },
+      {
+        "port": 80,
+        "protocol": "tcp",
+        "service_name": "http",
+        "banner": "nginx/1.18.0"
+      }
+    ],
+    "software": [
+      {
+        "product": "vsftpd",
+        "version": "3.0.3",
+        "vendor": "vsftpd project"
+      },
+      {
+        "product": "nginx",
+        "version": "1.18.0",
+        "vendor": "nginx inc"
+      }
+    ],
+    "vulnerabilities": []
+  }
+]
