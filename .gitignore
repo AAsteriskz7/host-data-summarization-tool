@@ -52,3 +52,8 @@ htmlcov/
 # Flask
 instance/
 .webassets-cache
+
+# Kiro Specs
+.kiro/specs/*/tasks.md
+.kiro/specs/*/design.md
+.kiro/specs/*/requirements.md

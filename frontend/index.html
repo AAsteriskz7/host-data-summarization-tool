@@ -8,13 +8,83 @@
 </head>
 <body>
     <div class="container">
-        <h1>Censys Host Summarizer</h1>
-        <p>AI-powered cybersecurity analysis of host data</p>
+        <header class="app-header">
+            <h1>Censys Host Summarizer</h1>
+            <p class="app-description">AI-powered cybersecurity analysis of host data</p>
+        </header>
         
-        <!-- Placeholder for future components -->
-        <div id="app">
-            <p>Frontend structure ready for implementation</p>
-        </div>
+        <main class="app-main">
+            <!-- Host Selection Section -->
+            <section class="host-selector-section">
+                <h2>Select Host</h2>
+                <div class="selector-container">
+                    <label for="ip-dropdown" class="selector-label">Choose IP Address:</label>
+                    <select id="ip-dropdown" class="ip-dropdown" disabled>
+                        <option value="">Loading IP addresses...</option>
+                    </select>
+                    <div class="loading-spinner" id="dropdown-loading" style="display: none;">
+                        <div class="spinner"></div>
+                        <span>Loading hosts...</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Control Panel Section -->
+            <section class="control-panel">
+                <button id="generate-summary-btn" class="btn btn-primary" disabled>
+                    <span class="btn-text">Generate AI Summary</span>
+                    <div class="btn-loading" style="display: none;">
+                        <div class="spinner"></div>
+                        <span>Generating...</span>
+                    </div>
+                </button>
+            </section>
+
+            <!-- Content Display Area -->
+            <div class="content-grid">
+                <!-- Raw Data Display Section -->
+                <section class="raw-data-section">
+                    <h2>Host Data</h2>
+                    <div class="data-container">
+                        <div class="placeholder-message" id="raw-data-placeholder">
+                            Select an IP address to view host data
+                        </div>
+                        <pre id="raw-data-display" class="data-display" style="display: none;"></pre>
+                        <div class="loading-state" id="raw-data-loading" style="display: none;">
+                            <div class="spinner"></div>
+                            <span>Loading host data...</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- AI Summary Display Section -->
+                <section class="summary-section">
+                    <h2>AI Security Analysis</h2>
+                    <div class="summary-container">
+                        <div class="placeholder-message" id="summary-placeholder">
+                            Generate a summary to view AI analysis
+                        </div>
+                        <div id="summary-display" class="summary-display" style="display: none;"></div>
+                        <div class="loading-state" id="summary-loading" style="display: none;">
+                            <div class="spinner"></div>
+                            <span>Generating AI summary...</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Error Display Section -->
+            <section class="error-section" id="error-section" style="display: none;">
+                <div class="error-message">
+                    <div class="error-icon">⚠️</div>
+                    <div class="error-content">
+                        <h3>Error</h3>
+                        <p id="error-text"></p>
+                    </div>
+                    <button class="error-close" id="error-close">×</button>
+                </div>
+            </section>
+        </main>
     </div>
     
     <script src="script.js"></script>
