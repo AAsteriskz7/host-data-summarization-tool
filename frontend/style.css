@@ -210,6 +210,31 @@ section h2 {
     overflow-y: auto;
 }
 
+.summary-header {
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.summary-header strong {
+    color: #2d3748;
+    font-size: 1.1rem;
+}
+
+.summary-timestamp {
+    font-size: 0.875rem;
+    color: #718096;
+    margin-top: 0.25rem;
+}
+
+.summary-content {
+    color: #4a5568;
+}
+
+.summary-content strong {
+    color: #2d3748;
+}
+
 /* Loading States */
 .loading-state,
 .loading-spinner {
