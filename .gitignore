@@ -57,3 +57,4 @@ instance/
 .kiro/specs/*/tasks.md
 .kiro/specs/*/design.md
 .kiro/specs/*/requirements.md
+.kiro/specs/censys-host-summarizer/
